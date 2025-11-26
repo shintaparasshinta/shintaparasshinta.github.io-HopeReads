@@ -1,0 +1,157 @@
+.shop-header h2 {
+  font-family: "Cormorant", serif;
+  font-size: 52px;
+  font-weight: 600;
+  color: #5a4633;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.shop-header p {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  color: #6f4e37;
+  text-align: center;
+  margin-top: 8px;
+  margin-bottom: 40px;
+}
+
+.shop-filters {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.dropdown-btn {
+  font-family: "Poppins", sans-serif;
+  background: #fffefa;
+  padding: 14px 22px;
+  border-radius: 12px;
+  border: 2px solid #a48e7d;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.2s;
+}
+
+.dropdown-btn:hover {
+  background: #f5eee6;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: #fffefa;
+  min-width: 180px;
+  border-radius: 10px;
+  border: 1.5px solid #a48e7d;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  padding: 10px 0;
+  z-index: 20;
+}
+
+.dropdown-content a {
+  font-family: "Poppins", sans-serif;
+  color: #5a4633;
+  padding: 10px 18px;
+  display: block;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background: #f5eee6;
+}
+
+.dropdown-content.show {
+  display: block;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 40px;
+  padding: 40px;
+  justify-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.book-card {
+  text-align: left;
+  width: 180px;
+}
+
+.book-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.book-card:hover img {
+  transform: scale(1.03);
+}
+
+.book-title {
+  font-size: 18px;
+  margin-top: 12px;
+  font-weight: bold;
+  color: #5a4633;
+}
+
+.book-author {
+  font-size: 14px;
+  color: #6f4e37;
+  margin-top: 4px;
+}
+
+.book-price {
+  margin-top: 6px;
+  font-weight: bold;
+  color: #5a4633;
+}
+
+.add-btn {
+  margin-top: 10px;
+  padding: 6px 14px;
+  border: 1px solid #5a4633;
+  background: #fffefa;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #5a4633;
+  color: #fffcf3;
+}
+
+.cart-popup {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #6c4c3f;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 99999;
+}
+
+.cart-popup.show {
+  opacity: 1;
+  transform: translateY(0);
+}

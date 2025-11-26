@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HopeReads</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="navbar.css" />
+    <link rel="stylesheet" href="order.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="HopeReads.png" alt="HopeReads" width="224" height="48" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav text-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="information.html">Information</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="order.html">Order</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="order-container container mt-5 mb-5">
+      <div class="row">
+        <div class="col-lg-7">
+          <h2 class="form-title">Formulir Pemesanan</h2>
+
+          <div class="order-form">
+            <label>Nama :</label>
+            <input id="name" type="text" class="form-control custom-input" />
+
+            <label class="mt-3">No. Hp :</label>
+            <input id="phone" type="text" class="form-control custom-input" />
+            <p id="phoneError" class="text-danger"></p>
+
+            <label class="mt-3">Email</label>
+            <input id="email" type="email" class="form-control custom-input" />
+            <p id="emailError" class="text-danger"></p>
+
+            <label class="mt-3">Alamat Pengiriman :</label>
+            <textarea
+              id="address"
+              class="form-control custom-input"
+              rows="3"
+            ></textarea>
+
+            <label class="mt-4">Metode Pembayaran :</label>
+            <div class="payment-options d-flex mt-2">
+              <div class="form-check me-4">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="payment"
+                  checked
+                />
+                <label class="form-check-label">Transfer Bank</label>
+              </div>
+
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="payment" />
+                <label class="form-check-label">E-Wallet</label>
+              </div>
+            </div>
+
+            <label class="mt-3">Catatan :</label>
+            <textarea
+              id="note"
+              class="form-control custom-input"
+              rows="3"
+            ></textarea>
+
+            <button id="confirmOrder" class="btn confirm-btn mt-4">
+              Konfirmasi Pesanan
+            </button>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <h2 class="cart-title">Keranjang</h2>
+          <div class="cart-box">
+            <div id="cart-items"></div>
+
+            <div class="d-flex justify-content-between mt-3">
+              <strong>Biaya Pengiriman</strong>
+              <span id="shipping">Rp 10.000</span>
+            </div>
+
+            <hr />
+
+            <div class="d-flex justify-content-between mt-3">
+              <strong>Total</strong>
+              <strong id="total-price" class="text-brown">Rp 0</strong>
+            </div>
+          </div>
+          <div id="cart-alert-card" class="cart-alert-card">
+            Keranjang masih kosong.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="big-popout" class="big-popout hidden">
+      <div class="big-popout-box">
+        <h2>Pesanan Berhasil!</h2>
+        <p>Terima kasih telah memesan di HopeReads.</p>
+        <button id="closePopout">Tutup</button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a href="index.html">
+            <img src="HopeReads1.png" alt="HopeReads" class="footer-logo" />
+          </a>
+          <p>Temukan cerita terbaikmu di sini.</p>
+        </div>
+
+        <div class="footer-menu">
+          <h3>Menu</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="shop.html">Shop</a>
+          <a href="information.html">Information</a>
+          <a href="order.html">Order</a>
+        </div>
+
+        <div class="footer-help">
+          <h3>Bantuan</h3>
+          <a href="information.html#order">Cara Order</a>
+          <a href="information.html#pengiriman">Pengiriman</a>
+          <a href="information.html#kebijakan">Kebijakan Toko</a>
+          <a href="information.html#faq">FAQ</a>
+        </div>
+
+        <div class="footer-social">
+          <h3>Instagram</h3>
+          <p>@Hopereads_jpeg</p>
+
+          <h3 style="margin-top: 18px">TikTok</h3>
+          <p>@Hopereads_id</p>
+
+          <h3 style="margin-top: 18px">Email</h3>
+          <p>Hopereads@gmail.com</p>
+        </div>
+      </div>
+
+      <hr class="footer-line" />
+
+      <p class="footer-bottom">Made with love for book lovers.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      /*   fungsi format dan loadCart (pakai yang kamu punya)   */
+      function formatRupiah(num) {
+        return "Rp " + num.toLocaleString("id-ID");
+      }
+      function loadCart() {
+        const cartContainer = document.getElementById("cart-items");
+        const totalPriceEl = document.getElementById("total-price");
+        const alertCard = document.getElementById("cart-alert-card");
+
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        let shipping = 10000;
+        let total = 0;
+
+        cartContainer.innerHTML = "";
+
+        if (cart.length === 0) {
+          totalPriceEl.innerText = "Rp 0";
+
+          // TAMPILKAN CARD ALERT
+          alertCard.style.display = "block";
+          alertCard.innerText = "Keranjang masih kosong.";
+
+          return;
+        }
+
+        // SEMBUNYIKAN CARD JIKA ADA ITEM
+        alertCard.style.display = "none";
+
+        cart.forEach((item, index) => {
+          let subtotal = item.price * item.qty;
+          total += subtotal;
+
+          cartContainer.innerHTML += `
+        <div class="cart-item d-flex justify-content-between align-items-center">
+            <div class="w-75">
+                <strong>${item.title}</strong>
+                <div class="d-flex justify-content-between">
+                    <div>- ${item.qty}x +</div>
+                    <div>${formatRupiah(item.price)}</div>
+                </div>
+            </div>
+
+            <button class="btn btn-danger btn-sm ms-2" onclick="deleteItem(${index})">
+                Hapus
+            </button>
+        </div>
+        <hr>
+        `;
+        });
+
+        totalPriceEl.innerText = formatRupiah(total + shipping);
+      }
+
+      /*   delete item (jaga konsistensi field qty/quantity)   */
+      function deleteItem(index) {
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        cart.splice(index, 1);
+        localStorage.setItem("cart", JSON.stringify(cart));
+        loadCart();
+      }
+
+      /* panggil pertama kali */
+      loadCart();
+
+      /*   POP-OUT BIG (pastikan elemen #big-popout ada di HTML)   */
+      function showBigPopout() {
+        const big = document.getElementById("big-popout");
+        if (!big) return;
+        big.classList.remove("hidden");
+      }
+      function hideBigPopout() {
+        const big = document.getElementById("big-popout");
+        if (!big) return;
+        big.classList.add("hidden");
+      }
+      document
+        .getElementById("closePopout")
+        .addEventListener("click", function () {
+          hideBigPopout();
+        });
+
+      /*   HANDLER KONFIRMASI (replace handler lama dengan ini)   */
+      document
+        .getElementById("confirmOrder")
+        .addEventListener("click", function (e) {
+          e.preventDefault();
+
+          // CEK KERANJANG
+          let cart = JSON.parse(localStorage.getItem("cart")) || [];
+          if (cart.length === 0) {
+            const alertCard = document.getElementById("cart-alert-card");
+            alertCard.style.display = "block";
+            alertCard.innerText =
+              "Keranjang masih kosong. Tidak bisa melakukan pemesanan.";
+            return;
+          }
+
+          // ambil input
+          const nameEl = document.getElementById("name");
+          const phoneEl = document.getElementById("phone");
+          const emailEl = document.getElementById("email");
+          const addressEl = document.getElementById("address");
+
+          const phoneError = document.getElementById("phoneError");
+          const emailError = document.getElementById("emailError");
+
+          phoneError.textContent = "";
+          emailError.textContent = "";
+
+          let valid = true;
+
+          // VALIDASI PHONE
+          const phone = phoneEl.value.trim();
+          const phoneDigits = phone.replace(/\D/g, "");
+          if (
+            !(
+              /^(08|\+62)/.test(phone) &&
+              phoneDigits.length >= 10 &&
+              phoneDigits.length <= 12
+            )
+          ) {
+            phoneError.textContent = "No HP harus 08 / +62 & 10-12 digit";
+            valid = false;
+          }
+
+          // VALIDASI EMAIL
+          const email = emailEl.value.trim();
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!email || !emailRegex.test(email)) {
+            emailError.textContent = "Format email tidak valid";
+            valid = false;
+          }
+
+          if (!valid) return;
+
+          // TAMPILKAN POP OUT
+          showBigPopout();
+
+          // RESET FORM
+          nameEl.value = "";
+          phoneEl.value = "";
+          emailEl.value = "";
+          addressEl.value = "";
+
+          // HAPUS CART
+          localStorage.removeItem("cart");
+          loadCart();
+        });
+      /* tutup script */
+    </script>
+  </body>
+</html>

@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HopeReads</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="navbar.css" />
+    <link rel="stylesheet" href="shop.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="HopeReads.png" alt="HopeReads" width="224" height="48" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav text-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="information.html">Information</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="order.html">Order</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="shop-header">
+      <h2>Find Your Book!</h2>
+      <p>Jelajahi koleksi buku kami dan temukan cerita favoritmu.</p>
+
+      <div class="shop-filters">
+        <!-- Dropdown Kategori -->
+        <div class="dropdown">
+          <button
+            class="dropdown-btn"
+            onclick="toggleDropdown('kategoriDropdown')"
+          >
+            <i class="bi bi-list"></i> Semua Kategori
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div id="kategoriDropdown" class="dropdown-content">
+            <a href="#">Semua Kategori</a>
+            <a href="#">Fiksi</a>
+            <a href="#">Non-fiksi</a>
+            <a href="#">Akademik</a>
+            <a href="#">Kids</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button class="dropdown-btn" onclick="toggleDropdown('sortDropdown')">
+            Sort by <i class="bi bi-chevron-down"></i>
+          </button>
+          <div id="sortDropdown" class="dropdown-content">
+            <a href="#">Terbaru</a>
+            <a href="#">Terlama</a>
+            <a href="#">Harga Terendah</a>
+            <a href="#">Harga Tertinggi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="book-list">
+      <div class="book-card" data-category="fiksi">
+        <img src="cover/fiksi/5 cm.jpeg" alt="5 cm" />
+        <h3 class="book-title">5 cm</h3>
+        <p class="book-author">by : Donny Dhirgantoro</p>
+        <p class="book-price">Rp 105.000</p>
+        <button
+          class="add-btn"
+          data-title="5 cm"
+          data-author="Donny Dhirgantoro"
+          data-price="105000"
+          data-img="cover/fiksi/5 cm.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="fiksi">
+        <img src="cover/fiksi/Dilan1990 (Dilan1).jpeg" alt="Dilan 1990" />
+        <h3 class="book-title">Dilan 1990</h3>
+        <p class="book-author">by : Pidi Baiq</p>
+        <p class="book-price">Rp 50.000</p>
+        <button
+          class="add-btn"
+          data-title="Dilan 1990"
+          data-author="Pidi Baiq"
+          data-price="50000"
+          data-img="cover/fiksi/Dilan1990 (Dilan1).jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="fiksi">
+        <img src="cover/fiksi/Hujan - Tere Liye.jpeg" alt="Hujan" />
+        <h3 class="book-title">Hujan</h3>
+        <p class="book-author">by : Tere Liye</p>
+        <p class="book-price">Rp 99.000</p>
+        <button
+          class="add-btn"
+          data-title="Hujan"
+          data-author="Tere Liye"
+          data-price="99000"
+          data-img="cover/fiksi/Hujan - Tere Liye.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="fiksi">
+        <img
+          src="cover/fiksi/Laskar Pelangi Design_ Andreas Kusumahadi.jpeg"
+          alt="Laskar Pelangi"
+        />
+        <h3 class="book-title">Laskar Pelangi</h3>
+        <p class="book-author">by : Andrea Hirata</p>
+        <p class="book-price">Rp 89.000</p>
+        <button
+          class="add-btn"
+          data-title="Laskar Pelangi"
+          data-author="Andrea Hirata"
+          data-price="89000"
+          data-img="cover/fiksi/Laskar Pelangi Design_ Andreas Kusumahadi.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="fiksi">
+        <img src="cover/fiksi/Laut Bercerita.jpeg" alt="Laut Bercerita" />
+        <h3 class="book-title">Laut Bercerita</h3>
+        <p class="book-author">by : Leila S. Chudori</p>
+        <p class="book-price">Rp 92.000</p>
+        <button
+          class="add-btn"
+          data-title="Laut Bercerita"
+          data-author="Leila S. Chudori"
+          data-price="92000"
+          data-img="cover/fiksi/Laut Bercerita.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="fiksi">
+        <img
+          src="cover/fiksi/Negeri 5 Menara by A_Fuadi.jpeg"
+          alt="Negeri 5 Menara"
+        />
+        <h3 class="book-title">Negeri 5 Menara</h3>
+        <p class="book-author">by : Andy Fuadi</p>
+        <p class="book-price">Rp 98.000</p>
+        <button
+          class="add-btn"
+          data-title="Negeri 5 Menara"
+          data-author="Andy Fuadi"
+          data-price="98000"
+          data-img="cover/fiksi/Negeri 5 Menara by A_Fuadi.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="fiksi">
+        <img src="cover/fiksi/perahu.jpeg" alt="Perahu Kertas" />
+        <h3 class="book-title">Perahu Kertas</h3>
+        <p class="book-author">by : Dee Lestari</p>
+        <p class="book-price">Rp 82.000</p>
+        <button
+          class="add-btn"
+          data-title="Perahu Kertas"
+          data-author="Dee Lestari"
+          data-price="82000"
+          data-img="cover/fiksi/perahu.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="fiksi">
+        <img
+          src="cover/fiksi/seporsi.jpeg"
+          alt="Seporsi Mie Ayam Sebelum Mati"
+        />
+        <h3 class="book-title">Seporsi Mie Ayam Sebelum Mati</h3>
+        <p class="book-author">by : Brian Khrisna</p>
+        <p class="book-price">Rp 94.000</p>
+        <button
+          class="add-btn"
+          data-title="Seporsi Mie Ayam Sebelum Mati"
+          data-author="Brian Khrisna"
+          data-price="94000"
+          data-img="cover/fiksi/seporsi.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="fiksi">
+        <img src="cover/fiksi/the fault.jpeg" alt="The Fault in Our Stars" />
+        <h3 class="book-title">The Fault in Our Stars</h3>
+        <p class="book-author">by : John Green</p>
+        <p class="book-price">Rp 97.000</p>
+        <button
+          class="add-btn"
+          data-title="The Fault in Our Stars"
+          data-author="John Green"
+          data-price="97000"
+          data-img="cover/fiksi/the fault.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="fiksi">
+        <img src="cover/fiksi/Why Don’t We_.jpeg" alt="Why Don't We?" />
+        <h3 class="book-title">Why Don't We?</h3>
+        <p class="book-author">by : Winter Sonata</p>
+        <p class="book-price">Rp 89.000</p>
+        <button
+          class="add-btn"
+          data-title="Why Don't We?"
+          data-author="Winter Sonata"
+          data-price="89000"
+          data-img="cover/fiksi/Why Don’t We_.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="non-fiksi">
+        <img src="cover/non-fiksi/Atomic Habits.jpeg" alt="Atomic Habits" />
+        <h3 class="book-title">Atomic Habits</h3>
+        <p class="book-author">by : James Clear</p>
+        <p class="book-price">Rp 110.000</p>
+        <button
+          class="add-btn"
+          data-title="Atomic Habits"
+          data-author="James Clear"
+          data-price="110000"
+          data-img="cover/non-fiksi/Atomic Habits.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="non-fiksi">
+        <img
+          src="cover/non-fiksi/berani tidak disukai.jpeg"
+          alt="Berani Tidak Disukai"
+        />
+        <h3 class="book-title">Berani Tidak Disukai</h3>
+        <p class="book-author">by : Ichiro Kishimi & Fumitake Koga</p>
+        <p class="book-price">Rp 90.000</p>
+        <button
+          class="add-btn"
+          data-title="Berani Tidak Disukai"
+          data-author="Ichiro Kishimi & Fumitake Koga"
+          data-price="90000"
+          data-img="cover/non-fiksi/berani tidak disukai.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="non-fiksi">
+        <img src="cover/non-fiksi/filosofi teras.jpg" alt="Filosofi Teras" />
+        <h3 class="book-title">Filosofi Teras</h3>
+        <p class="book-author">by : Henry Manampiring</p>
+        <p class="book-price">Rp 85.000</p>
+        <button
+          class="add-btn"
+          data-title="Filosofi Teras"
+          data-author="Henry Manampiring"
+          data-price="85000"
+          data-img="cover/non-fiksi/filosofi teras.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="non-fiksi">
+        <img src="cover/non-fiksi/habit.jpg" alt="The Power of Habit" />
+        <h3 class="book-title">The Power of Habit</h3>
+        <p class="book-author">by : Charles Duhigg</p>
+        <p class="book-price">Rp 99.000</p>
+        <button
+          class="add-btn"
+          data-title="The Power of Habit"
+          data-author="Charles Duhigg"
+          data-price="99000"
+          data-img="cover/non-fiksi/habit.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="non-fiksi">
+        <img
+          src="cover/non-fiksi/Rich dad poor dad.jpeg"
+          alt="Rich Dad Poor Dad"
+        />
+        <h3 class="book-title">Rich Dad Poor Dad</h3>
+        <p class="book-author">by : Robert T. Kiyosaki</p>
+        <p class="book-price">Rp 95.000</p>
+        <button
+          class="add-btn"
+          data-title="Rich Dad Poor Dad"
+          data-author="Robert T. Kiyosaki"
+          data-price="95000"
+          data-img="cover/non-fiksi/Rich dad poor dad.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="non-fiksi">
+        <img
+          src="cover/non-fiksi/Sebuah Seni untuk Bersikap Bodo Amat_ Pendekatan Yang W….jpeg"
+          alt="Sebuah Seni untuk Bersikap Bodo Amat"
+        />
+        <h3 class="book-title">Sebuah Seni untuk Bersikap Bodo Amat</h3>
+        <p class="book-author">by : Mark Manson</p>
+        <p class="book-price">Rp 92.000</p>
+        <button
+          class="add-btn"
+          data-title="Sebuah Seni untuk Bersikap Bodo Amat"
+          data-author="Mark Manson"
+          data-price="92000"
+          data-img="cover/non-fiksi/Sebuah Seni untuk Bersikap Bodo Amat_ Pendekatan Yang W….jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="non-fiksi">
+        <img src="cover/non-fiksi/self healing.jpeg" alt="Self Healing" />
+        <h3 class="book-title">Self Healing</h3>
+        <p class="book-author">by : Ardhi Mohamad</p>
+        <p class="book-price">Rp 88.000</p>
+        <button
+          class="add-btn"
+          data-title="Self Healing"
+          data-author="Ardhi Mohamad"
+          data-price="88000"
+          data-img="cover/non-fiksi/self healing.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="non-fiksi">
+        <img
+          src="cover/non-fiksi/seni hidup minimalis.jpeg"
+          alt="Seni Hidup Minimalis"
+        />
+        <h3 class="book-title">Seni Hidup Minimalis</h3>
+        <p class="book-author">by : Francine Jay</p>
+        <p class="book-price">Rp 87.000</p>
+        <button
+          class="add-btn"
+          data-title="Seni Hidup Minimalis"
+          data-author="Francine Jay"
+          data-price="87000"
+          data-img="cover/non-fiksi/seni hidup minimalis.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="non-fiksi">
+        <img src="cover/non-fiksi/think again.jpg" alt="Think Again" />
+        <h3 class="book-title">Think Again</h3>
+        <p class="book-author">by : Adam Grant</p>
+        <p class="book-price">Rp 100.000</p>
+        <button
+          class="add-btn"
+          data-title="Think Again"
+          data-author="Adam Grant"
+          data-price="100000"
+          data-img="cover/non-fiksi/think again.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="non-fiksi">
+        <img src="cover/non-fiksi/ydy.jpg" alt="You Do You" />
+        <h3 class="book-title">You Do You</h3>
+        <p class="book-author">by : Fellexandra Ruby</p>
+        <p class="book-price">Rp 90.000</p>
+        <button
+          class="add-btn"
+          data-title="You Do You"
+          data-author="Fellexandra Ruby"
+          data-price="90000"
+          data-img="cover/non-fiksi/ydy.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="akademik">
+        <img src="cover/akademik/ekonomi.jpg" alt="Makroekonomi" />
+        <h3 class="book-title">Makroekonomi</h3>
+        <p class="book-author">by : Sadono Sukirno</p>
+        <p class="book-price">Rp 120.000</p>
+        <button
+          class="add-btn"
+          data-title="Makroekonomi"
+          data-author="Sadono Sukirno"
+          data-price="120000"
+          data-img="cover/akademik/ekonomi.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="akademik">
+        <img src="cover/akademik/kimia dasar.jpg" alt="Kimia Dasar" />
+        <h3 class="book-title">Kimia Dasar</h3>
+        <p class="book-author">by : Raymond Chang</p>
+        <p class="book-price">Rp 130.000</p>
+        <button
+          class="add-btn"
+          data-title="Kimia Dasar"
+          data-author="Raymond Chang"
+          data-price="130000"
+          data-img="cover/akademik/kimia dasar.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="akademik">
+        <img
+          src="cover/akademik/koding.jpg"
+          alt="Koding & Kecerdasan Artifisial"
+        />
+        <h3 class="book-title">Koding dan Kecerdasan Artifisial</h3>
+        <p class="book-author">by : Muhammad Rafi Fajar Rizky</p>
+        <p class="book-price">Rp 115.000</p>
+        <button
+          class="add-btn"
+          data-title="Koding dan Kecerdasan Artifisial"
+          data-author="Muhammad Rafi Fajar Rizky"
+          data-price="115000"
+          data-img="cover/akademik/koding.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="akademik">
+        <img
+          src="cover/akademik/oxford.jpg"
+          alt="Oxford Learner's Pocket Grammar"
+        />
+        <h3 class="book-title">Oxford Learner's Pocket Grammar</h3>
+        <p class="book-author">by : John Eastwood</p>
+        <p class="book-price">Rp 75.000</p>
+        <button
+          class="add-btn"
+          data-title="Oxford Learner's Pocket Grammar"
+          data-author="John Eastwood"
+          data-price="75000"
+          data-img="cover/akademik/oxford.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="akademik">
+        <img src="cover/akademik/penelitian.jpg" alt="Metodologi Penelitian" />
+        <h3 class="book-title">Metodologi Penelitian</h3>
+        <p class="book-author">by : Rully Indrawan & Poppy Yaniawati</p>
+        <p class="book-price">Rp 140.000</p>
+        <button
+          class="add-btn"
+          data-title="Metodologi Penelitian"
+          data-author="Rully Indrawan & Poppy Yaniawati"
+          data-price="140000"
+          data-img="cover/akademik/penelitian.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="akademik">
+        <img
+          src="cover/akademik/pengantar bisnis.jpeg"
+          alt="Pengantar Bisnis"
+        />
+        <h3 class="book-title">Pengantar Bisnis</h3>
+        <p class="book-author">by : Rizki Pujiyanto</p>
+        <p class="book-price">Rp 110.000</p>
+        <button
+          class="add-btn"
+          data-title="Pengantar Bisnis"
+          data-author="Rizki Pujiyanto"
+          data-price="110000"
+          data-img="cover/akademik/pengantar bisnis.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="kids">
+        <img src="cover/kids/25.jpg" alt="25 Nabi dan Rasul" />
+        <h3 class="book-title">Cerita Bergambar 25 Nabi & Rasul</h3>
+        <p class="book-author">by : Irsyad Zulfahm</p>
+        <p class="book-price">Rp 70.000</p>
+        <button
+          class="add-btn"
+          data-title="Cerita Bergambar 25 Nabi & Rasul"
+          data-author="Irsyad Zulfahm"
+          data-price="70000"
+          data-img="cover/kids/25.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="kids">
+        <img src="cover/kids/100.jpeg" alt="100 Cerita Rakyat Nusantara" />
+        <h3 class="book-title">100 Cerita Rakyat Nusantara</h3>
+        <p class="book-author">by : Dian K.</p>
+        <p class="book-price">Rp 65.000</p>
+        <button
+          class="add-btn"
+          data-title="100 Cerita Rakyat Nusantara"
+          data-author="Dian K."
+          data-price="65000"
+          data-img="cover/kids/100.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="kids">
+        <img
+          src="cover/kids/Buku Atifa di Taman Impian.jpeg"
+          alt="Buku Atifa"
+        />
+        <h3 class="book-title">Buku Atifa di Taman Impian</h3>
+        <p class="book-author">by : Nona Ernawati</p>
+        <p class="book-price">Rp 60.000</p>
+        <button
+          class="add-btn"
+          data-title="Buku Atifa di Taman Impian"
+          data-author="Nona Ernawati"
+          data-price="60000"
+          data-img="cover/kids/Buku Atifa di Taman Impian.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="kids">
+        <img src="cover/kids/Cooking is Fun!.jpeg" alt="Cooking Is Fun" />
+        <h3 class="book-title">Cooking Is Fun</h3>
+        <p class="book-author">by : Ipop S. Purintyas</p>
+        <p class="book-price">Rp 72.000</p>
+        <button
+          class="add-btn"
+          data-title="Cooking Is Fun"
+          data-author="Ipop S. Purintyas"
+          data-price="72000"
+          data-img="cover/kids/Cooking is Fun!.jpeg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+
+      <div class="book-card" data-category="kids">
+        <img src="cover/kids/si juki.jpg" alt="Si Juki" />
+        <h3 class="book-title">Si Juki : Lika-Liku Anak Kos</h3>
+        <p class="book-author">by : Faza Meonk</p>
+        <p class="book-price">Rp 78.000</p>
+        <button
+          class="add-btn"
+          data-title="Si Juki : Lika-Liku Anak Kos"
+          data-author="Faza Meonk"
+          data-price="78000"
+          data-img="cover/kids/si juki.jpg"
+        >
+          Tambah ke Keranjang
+        </button>
+      </div>
+    </div>
+
+    <div id="cart-popup" class="cart-popup">
+      Berhasil ditambahkan ke keranjang!
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a href="index.html">
+            <img src="HopeReads1.png" alt="HopeReads" class="footer-logo" />
+          </a>
+          <p>Temukan cerita terbaikmu di sini.</p>
+        </div>
+
+        <div class="footer-menu">
+          <h3>Menu</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="shop.html">Shop</a>
+          <a href="information.html">Information</a>
+          <a href="order.html">Order</a>
+        </div>
+
+        <div class="footer-help">
+          <h3>Bantuan</h3>
+          <a href="information.html#order">Cara Order</a>
+          <a href="information.html#pengiriman">Pengiriman</a>
+          <a href="information.html#kebijakan">Kebijakan Toko</a>
+          <a href="information.html#faq">FAQ</a>
+        </div>
+
+        <div class="footer-social">
+          <h3>Instagram</h3>
+          <p>
+            <a href="https://www.instagram.com/">@Hopereads_jpeg</a>
+          </p>
+
+          <h3 style="margin-top: 18px">TikTok</h3>
+          <p>
+            <a href="https://www.tiktok.com/">@Hopereads_id</a>
+          </p>
+
+          <h3 style="margin-top: 18px">Email</h3>
+          <p>Hopereads@gmail.com</p>
+        </div>
+      </div>
+
+      <hr class="footer-line" />
+
+      <p class="footer-bottom">Made with love for book lovers.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Dropdown Open & Close
+      function toggleDropdown(id) {
+        const menu = document.getElementById(id);
+
+        // Tutup dropdown lain
+        document.querySelectorAll(".dropdown-content").forEach((d) => {
+          if (d.id !== id) d.style.display = "none";
+        });
+
+        // Toggle dropdown aktif
+        menu.style.display = menu.style.display === "block" ? "none" : "block";
+      }
+
+      // Tutup dropdown saat klik di luar
+      document.addEventListener("click", function (event) {
+        if (!event.target.closest(".dropdown")) {
+          document
+            .querySelectorAll(".dropdown-content")
+            .forEach((d) => (d.style.display = "none"));
+        }
+      });
+
+      //   GET ELEMEN BUKU
+      const bookList = document.querySelector(".book-list");
+      const bookCards = Array.from(document.querySelectorAll(".book-card"));
+
+      function parsePrice(text) {
+        return Number(text.replace(/[^0-9]/g, ""));
+      }
+
+      //   SORTING
+      function sortBooks(type) {
+        let sorted = [...bookCards];
+
+        if (type === "Terbaru") sorted.reverse();
+        if (type === "Terlama") sorted = [...bookCards];
+
+        if (type === "Harga Terendah") {
+          sorted.sort(
+            (a, b) =>
+              parsePrice(a.querySelector(".book-price").textContent) -
+              parsePrice(b.querySelector(".book-price").textContent)
+          );
+        }
+
+        if (type === "Harga Tertinggi") {
+          sorted.sort(
+            (a, b) =>
+              parsePrice(b.querySelector(".book-price").textContent) -
+              parsePrice(a.querySelector(".book-price").textContent)
+          );
+        }
+
+        bookList.innerHTML = "";
+        sorted.forEach((card) => bookList.appendChild(card));
+      }
+
+      //   KLIK DROPDOWN SORTING
+      document.querySelectorAll("#sortDropdown a").forEach((item) => {
+        item.addEventListener("click", () => {
+          const value = item.textContent.trim();
+          sortBooks(value);
+
+          document.getElementById("sortDropdown").style.display = "none";
+
+          document.querySelector(
+            ".dropdown-btn[onclick*='sortDropdown']"
+          ).innerHTML = value + ' <i class="bi bi-chevron-down"></i>';
+        });
+      });
+
+      //   KLIK DROPDOWN KATEGORI
+      document.querySelectorAll("#kategoriDropdown a").forEach((item) => {
+        item.addEventListener("click", () => {
+          const category = item.textContent.trim().toLowerCase();
+          document.getElementById("kategoriDropdown").style.display = "none";
+
+          document.querySelector(
+            ".dropdown-btn[onclick*='kategoriDropdown']"
+          ).innerHTML =
+            item.textContent.trim() + ' <i class="bi bi-chevron-down"></i>';
+
+          // Filter buku
+          bookCards.forEach((card) => {
+            const cardCategory = card.getAttribute("data-category");
+
+            if (category === "semua kategori") {
+              card.style.display = "block";
+            } else {
+              card.style.display = cardCategory === category ? "block" : "none";
+            }
+          });
+        });
+      });
+
+      document.querySelectorAll(".add-btn").forEach((button) => {
+        button.addEventListener("click", function () {
+          const book = {
+            title: this.dataset.title,
+            author: this.dataset.author,
+            price: parseInt(this.dataset.price),
+            img: this.dataset.img,
+            qty: 1,
+          };
+
+          let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+          const existing = cart.find((item) => item.title === book.title);
+
+          if (existing) {
+            existing.qty += 1;
+          } else {
+            cart.push(book);
+          }
+
+          localStorage.setItem("cart", JSON.stringify(cart));
+
+          //  POP UP / TOAST
+          const popup = document.getElementById("cart-popup");
+          popup.classList.add("show");
+
+          setTimeout(() => {
+            popup.classList.remove("show");
+          }, 1500);
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+body {
+  color: #6f4e37;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.info-header {
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 60px;
+}
+
+.info-header h1 {
+  font-family: "Cormorant", serif;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #594333;
+}
+
+.info-header p {
+  font-size: 18px;
+}
+
+.info-section {
+  width: 80%;
+  margin: auto;
+  margin-bottom: 90px;
+}
+
+.info-section h2 {
+  font-family: "Cormorant", serif;
+  font-weight: 700;
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #594333;
+}
+
+.info-section p {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+.order-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.order-item {
+  display: flex;
+  gap: 18px;
+}
+
+.order-item i {
+  font-size: 40px;
+  color: #594333;
+}
+
+.order-item h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.faq-item {
+  margin-top: 40px;
+  margin-bottom: 28px;
+}
+
+.faq-item h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.info-contact-text {
+  text-align: center;
+  margin: 80px 0 60px;
+  font-family: "Poppins", sans-serif;
+}
+
+.info-contact-text p {
+  font-size: 22px;
+  color: #6d4c41;
+  font-weight: 500;
+  line-height: 1.6;
+}
